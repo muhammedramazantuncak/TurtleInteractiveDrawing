@@ -5,11 +5,10 @@ drawing_board = turtle.Screen()
 drawing_board.bgcolor(str(input("Lütfen tahtanın rengini belirlemek için ingilizce bir renk giriniz : ")))
 drawing_board.title("Python Turtle")
 
-
 turtle_instance = turtle.Turtle()
 colour = str(input("Lütfen kalemin rengini ingilizce bir şekilde giriniz : "))
 turtle_instance.color(colour)
-size = float(input("Lütfen kalemin boyutunu giriniz : "))
+size = int(input("Lütfen kalemin boyutunu giriniz : "))
 turtle_instance.pensize(size)
 speed = turtle_instance.speed(0)
 forward = int(input("Lütfen kaleminizin kaç piksel boyunca ilerlemisini istediğinizi giriniz : "))
